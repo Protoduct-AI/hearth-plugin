@@ -1,0 +1,24 @@
+{
+  "name": "hearth",
+  "displayName": "Hearth",
+  "version": "1.0.0",
+  "description": "Log meals, weight and workouts in Hearth and review your progress through Hearth's hosted MCP server. Requires a Hearth Pro subscription.",
+  "author": {
+    "name": "ProtoductAI Inc.",
+    "email": "support@protoductai.com"
+  },
+  "homepage": "https://legal.hearth.protoductai.com",
+  "repository": "https://github.com/Protoduct-AI/hearth-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "diet",
+    "meals",
+    "calories",
+    "weight",
+    "fitness",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

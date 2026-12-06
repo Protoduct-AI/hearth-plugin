@@ -1,6 +1,6 @@
 # Hearth plugin
 
-Connects your agent to [Hearth](https://legal.hearth.protoductai.com), a personal diet coach app for iPhone, through Hearth's hosted MCP server at `https://mcp.hearth.protoductai.com/mcp`.
+Connects your agent to [Hearth](https://hearth.protoductai.com/en/), a personal diet coach app for iPhone, through Hearth's hosted MCP server at `https://mcp.hearth.protoductai.com/mcp`.
 
 This plugin works in Cursor and Grok Bot. It contains one MCP server and one skill (`get-started`). It has no commands, hooks or local code.
 
@@ -48,7 +48,7 @@ Hearth only reads and writes your own Hearth data. It does not access your calen
 
 - Privacy policy: https://legal.hearth.protoductai.com/privacy
 - Terms: https://legal.hearth.protoductai.com/terms
-- Support: https://legal.hearth.protoductai.com (support@protoductai.com)
+- Support: https://hearth.protoductai.com/en/support/ (support@protoductai.com)
 
 ## License
 

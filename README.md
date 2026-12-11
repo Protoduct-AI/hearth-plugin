@@ -7,7 +7,7 @@ This plugin works in Cursor and Grok Bot. It contains one MCP server and one ski
 ## Requirements
 
 - A Hearth account (the one you use in the Hearth iPhone app).
-- An active Hearth Pro subscription. Without Pro, `help` and `get_access_status` still work, and every other tool returns a short message saying Pro is required.
+- Hearth Pro for every tool. Without Pro, `help` and `get_access_status` always work, and each account gets free tries of the other tools once: they end when 5 saves are used up or 7 days have passed since the first use. After that, the other tools return a short message saying Pro is required.
 
 ## Connect
 
